@@ -11,6 +11,8 @@ const STATIC_ROUTES = [
   { path: "/escrita", priority: "0.8" },
   { path: "/vlog", priority: "0.6" },
   { path: "/frases", priority: "0.5" },
+  { path: "/links", priority: "0.7" },
+  { path: "/ai-project-lab", priority: "0.8" },
   { path: "/contacto", priority: "0.6" },
 ];
 
