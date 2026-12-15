@@ -1,7 +1,7 @@
 /** @type {import('next-sitemap').IConfig} */
 
 module.exports = {
-  siteUrl: 'http://manuelluvuvamo.vercel.app/',
+  siteUrl: 'https://manuelluvuvamo.vercel.app/',
   changefreq: 'daily',
   priority: 0.7,
   sitemapSize: 5000,
